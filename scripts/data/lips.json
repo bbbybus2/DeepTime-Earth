@@ -1,0 +1,1177 @@
+{
+ "_note": "Curated catalogue of major large igneous provinces (LIPs) for 0-1800 Ma. 'age' = onset of the main pulse used for the eruption event; 'range' = documented activity span. Geometry: polygons of Johansson et al. (2018) / Whittaker et al. (2015) matched by 'match' patterns ([source J|W, regex, age override or null = keep polygon age]); 'skip' = polygons consumed but not drawn (duplicates/mislabelled); 'lonRange' = keep only parts whose centroid lies in this longitude range; 'circles' = schematic extent [lat, lon, radius_km] for provinces without published polygons. Area in Mkm2, volume in Mkm3 (approximate, literature ranges).",
+ "lips": [
+  {
+   "id": "crbg",
+   "zh": "哥伦比亚河玄武岩",
+   "en": "Columbia River Basalt Group",
+   "age": 16.7,
+   "range": [
+    16.7,
+    5.5
+   ],
+   "type": "CFB",
+   "area": 0.21,
+   "vol": 0.21,
+   "plume": "yellowstone",
+   "env": "mco",
+   "match": [
+    [
+     "J",
+     "COLUMBIA RIVER BASALT",
+     16.7
+    ]
+   ],
+   "note": "约 95% 的熔岩在 16.7–15.9 Ma 间喷出，与中新世气候适宜期同期。",
+   "refs": "Kasbohm & Schoene 2018, Sci. Adv.; Reidel et al. 2013, GSA SP 497",
+   "skip": []
+  },
+  {
+   "id": "ethiopia",
+   "zh": "埃塞俄比亚–也门暗色岩",
+   "en": "Ethiopian–Yemen Traps",
+   "age": 31.0,
+   "range": [
+    31.0,
+    29.0
+   ],
+   "type": "CFB",
+   "area": 0.6,
+   "vol": 0.35,
+   "plume": "afar",
+   "env": null,
+   "match": [
+    [
+     "W",
+     "Ethiopian_flood_basalts",
+     31.0
+    ],
+    [
+     "W",
+     "Yemen_flood_basalts",
+     31.0
+    ]
+   ],
+   "note": "阿法尔地幔柱头部到达；随后红海、亚丁湾与东非裂谷相继张开。",
+   "refs": "Hofmann et al. 1997, Nature; Coulié et al. 2003, EPSL",
+   "skip": [
+    [
+     "J",
+     "ETHIOPIAN FLOOD BASALTS"
+    ],
+    [
+     "J",
+     "YEMEN FLOOD BASALTS"
+    ]
+   ]
+  },
+  {
+   "id": "naip",
+   "zh": "北大西洋火成岩省",
+   "en": "North Atlantic Igneous Province",
+   "age": 62.0,
+   "range": [
+    62.0,
+    54.0
+   ],
+   "type": "CFB+VPM",
+   "area": 1.3,
+   "vol": 6.0,
+   "plume": "iceland",
+   "env": "petm",
+   "match": [
+    [
+     "W",
+     "North_Atlantic_Igneous_Province",
+     56.0
+    ],
+    [
+     "J",
+     "BAFFIN ISLAND BASALTS",
+     61.0
+    ],
+    [
+     "J",
+     "TERTIARY VOLCANIC PROVINCE, BAFFIN BAY",
+     61.0
+    ],
+    [
+     "J",
+     "BRITISH TERTIARY VOLCANIC",
+     61.0
+    ]
+   ],
+   "note": "两期：62–58 Ma 与 56–54 Ma；第二期与古新世–始新世极热事件（PETM）及东北大西洋张开同时。",
+   "refs": "Storey et al. 2007, Science; Saunders 2016, Geol. Mag.",
+   "skip": [
+    [
+     "J",
+     "EARLY TERTIARY BASALTS ONSHORE-OFFSHORE, E-GREEN"
+    ]
+   ]
+  },
+  {
+   "id": "deccan",
+   "zh": "德干暗色岩",
+   "en": "Deccan Traps",
+   "age": 66.4,
+   "range": [
+    66.4,
+    65.4
+   ],
+   "type": "CFB",
+   "area": 0.5,
+   "vol": 1.3,
+   "plume": "reunion",
+   "env": "kpg",
+   "match": [
+    [
+     "J",
+     "DECCAN TRAPS",
+     66.4
+    ]
+   ],
+   "note": "90% 以上熔岩在不到 100 万年内喷出，跨越白垩纪–古近纪界线（66.0 Ma），与希克苏鲁伯撞击共同作用于大灭绝。",
+   "refs": "Schoene et al. 2019, Science; Sprain et al. 2019, Science",
+   "skip": []
+  },
+  {
+   "id": "madagascar",
+   "zh": "马达加斯加火成岩省",
+   "en": "Madagascar LIP",
+   "age": 91.0,
+   "range": [
+    92.0,
+    84.0
+   ],
+   "type": "CFB",
+   "area": 0.3,
+   "vol": null,
+   "plume": "marion",
+   "env": null,
+   "match": [
+    [
+     "J",
+     "CRETACEOUS VOLCANICS, MADAGASCAR",
+     91.0
+    ]
+   ],
+   "note": "马里恩地幔柱活动，伴随印度–塞舌尔与马达加斯加分离。",
+   "refs": "Storey et al. 1995, Science; Cucciniello et al. 2010, J. Petrol.",
+   "skip": []
+  },
+  {
+   "id": "clip",
+   "zh": "加勒比–哥伦比亚大洋高原",
+   "en": "Caribbean–Colombian Oceanic Plateau",
+   "age": 94.0,
+   "range": [
+    94.0,
+    89.0
+   ],
+   "type": "OP",
+   "area": 1.1,
+   "vol": 4.0,
+   "plume": "galapagos",
+   "env": "oae2",
+   "match": [
+    [
+     "J",
+     "CARIBBEAN FLOOD BASALTS",
+     94.0
+    ],
+    [
+     "J",
+     "VOLCANICS, EASTERN PANAMA",
+     94.0
+    ],
+    [
+     "J",
+     "VOLCANICS, CENTRAL PANAMA",
+     94.0
+    ],
+    [
+     "J",
+     "VOLCANICS, WESTERN EDGE OF WESTERN PANAM",
+     94.0
+    ],
+    [
+     "J",
+     "VOLCANICS, SOUTHWESTERN GUAYAPE",
+     94.0
+    ]
+   ],
+   "note": "主喷发期与塞诺曼–土伦期大洋缺氧事件 OAE2 同期；与加拉帕戈斯地幔柱的成因联系仍有争议。",
+   "refs": "Kerr et al. 2003, GSA SP; Turgeon & Creaser 2008, Nature",
+   "skip": []
+  },
+  {
+   "id": "halip",
+   "zh": "高北极火成岩省",
+   "en": "High Arctic LIP",
+   "age": 122.0,
+   "range": [
+    130.0,
+    80.0
+   ],
+   "type": "CFB+OP",
+   "area": 1.0,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "W",
+     "Alpha_Ridge",
+     null
+    ],
+    [
+     "W",
+     "Mendelyev_Ridge",
+     null
+    ],
+    [
+     "J",
+     "High Arctic Igneous Province \\(North of Svalbard\\)",
+     122.0
+    ]
+   ],
+   "note": "多期脉动（约 122 Ma 与 95–80 Ma），分布于斯瓦尔巴、法兰士约瑟夫地、斯维尔德鲁普盆地与阿尔法–门捷列夫海岭。",
+   "refs": "Corfu et al. 2013, Geol. Mag.; Dockman et al. 2018, Tectonophysics",
+   "skip": [
+    [
+     "J",
+     "ALPHA RIDGE"
+    ],
+    [
+     "J",
+     "MENDELEV"
+    ],
+    [
+     "J",
+     "Mendeleyev Ridge"
+    ],
+    [
+     "J",
+     "High Arctic Igneous Province \\(North of Greenland\\)"
+    ]
+   ]
+  },
+  {
+   "id": "kerguelen",
+   "zh": "凯尔盖朗高原–拉杰默哈尔",
+   "en": "Kerguelen Plateau & Rajmahal",
+   "age": 119.0,
+   "range": [
+    132.0,
+    35.0
+   ],
+   "type": "OP+CFB",
+   "area": 2.3,
+   "vol": 15.0,
+   "plume": "kerguelen",
+   "env": null,
+   "match": [
+    [
+     "J",
+     "SOUTHERN KERGUELEN",
+     119.0
+    ],
+    [
+     "J",
+     "CENTRAL KERGUELEN",
+     101.0
+    ],
+    [
+     "J",
+     "ELAN BANK",
+     108.0
+    ],
+    [
+     "J",
+     "NORTHERN KERGUELEN",
+     null
+    ],
+    [
+     "J",
+     "BROKEN RIDGE",
+     95.0
+    ],
+    [
+     "J",
+     "RAJMAHAL",
+     118.0
+    ],
+    [
+     "J",
+     "BUNBURY BASALTS",
+     132.0
+    ],
+    [
+     "J",
+     "NATURALISTE PLATEAU",
+     null
+    ]
+   ],
+   "note": "第二大的大洋高原；凯尔盖朗地幔柱自约 132 Ma（澳大利亚邦伯里玄武岩）持续活动至今，其尾部形成东经九十度海岭。",
+   "refs": "Coffin et al. 2002, J. Petrol.; Olierook et al. 2016, Gondwana Res.",
+   "skip": []
+  },
+  {
+   "id": "ojn",
+   "zh": "翁通爪哇–马尼希基–希库朗伊高原",
+   "en": "Ontong Java Nui",
+   "age": 122.0,
+   "range": [
+    123.0,
+    116.0
+   ],
+   "type": "OP",
+   "area": 3.5,
+   "vol": 60.0,
+   "plume": null,
+   "env": "oae1a",
+   "match": [
+    [
+     "J",
+     "ONTONG PLATEAU",
+     122.0
+    ],
+    [
+     "J",
+     "MANIHIKI",
+     118.0
+    ],
+    [
+     "J",
+     "HIKURANGI PLATEAU",
+     118.0
+    ]
+   ],
+   "note": "地球上体积最大的火成岩省；三块高原原为一体，后被洋中脊分割。与早阿普特期 OAE1a（Selli 事件）同期。成因（地幔柱头、撞击或其他）仍有争论。",
+   "refs": "Taylor 2006, EPSL; Mahoney et al. 1993, AGU Monogr.; Hoernle et al. 2010, GCA",
+   "skip": []
+  },
+  {
+   "id": "parana",
+   "zh": "巴拉那–埃滕德卡",
+   "en": "Paraná–Etendeka",
+   "age": 134.5,
+   "range": [
+    135.0,
+    133.0
+   ],
+   "type": "CFB+VPM",
+   "area": 1.2,
+   "vol": 1.0,
+   "plume": "tristan",
+   "env": "weissert",
+   "match": [
+    [
+     "J",
+     "PARANA FLOOD BASALTS",
+     134.5
+    ],
+    [
+     "J",
+     "ETENDEKA BASALTS",
+     134.5
+    ],
+    [
+     "W",
+     "SATL_Margin_SAm",
+     null
+    ],
+    [
+     "W",
+     "SATL_Margin_Africa",
+     null
+    ]
+   ],
+   "note": "特里斯坦地幔柱头部，喷发后南大西洋张开，地幔柱尾迹形成沃尔维斯海岭与里奥格兰德海隆。",
+   "refs": "Thiede & Vasconcelos 2010, Geology; Gomes & Vasconcelos 2021, J. Petrol.",
+   "skip": []
+  },
+  {
+   "id": "shatsky",
+   "zh": "沙茨基海隆",
+   "en": "Shatsky Rise",
+   "age": 144.6,
+   "range": [
+    145.0,
+    134.0
+   ],
+   "type": "OP",
+   "area": 0.48,
+   "vol": 4.0,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "SHATSKY RISE",
+     144.6
+    ]
+   ],
+   "note": "塔穆地块（Tamu Massif）是已知最大的单体火山之一，形成于洋中脊三联点附近。",
+   "refs": "Geldmacher et al. 2014, EPSL; Sager et al. 2013, Nat. Geosci.",
+   "skip": []
+  },
+  {
+   "id": "karoo",
+   "zh": "卡鲁–费拉尔",
+   "en": "Karoo–Ferrar",
+   "age": 183.0,
+   "range": [
+    183.0,
+    182.0
+   ],
+   "type": "CFB",
+   "area": 3.0,
+   "vol": 2.5,
+   "plume": null,
+   "env": "toae",
+   "match": [
+    [
+     "J",
+     "KAROO BASALTS",
+     183.0
+    ],
+    [
+     "J",
+     "TRANSANTARCTIC MOUNTAINS",
+     182.8
+    ],
+    [
+     "J",
+     "DUFEK MASSIF",
+     182.8
+    ],
+    [
+     "J",
+     "WHICHAWAY NUNATAKS",
+     182.8
+    ],
+    [
+     "J",
+     "THERON MOUNTAINS",
+     182.8
+    ],
+    [
+     "J",
+     "Dronning Maud Land",
+     183.0
+    ]
+   ],
+   "note": "冈瓦纳裂解前夕的大喷发，与托阿尔期大洋缺氧事件（T-OAE）及普林斯巴赫–托阿尔期生物危机同期。",
+   "refs": "Burgess et al. 2015, EPSL; Sell et al. 2014, EPSL",
+   "skip": []
+  },
+  {
+   "id": "camp",
+   "zh": "中大西洋岩浆省",
+   "en": "Central Atlantic Magmatic Province",
+   "age": 201.6,
+   "range": [
+    201.6,
+    200.9
+   ],
+   "type": "CFB",
+   "area": 10.0,
+   "vol": 2.5,
+   "plume": null,
+   "env": "etr",
+   "match": [
+    [
+     "J",
+     "Central Atlantic Magmatic Province",
+     201.6
+    ]
+   ],
+   "note": "面积最大的大陆火成岩省，横跨北美、南美、非洲与伊比利亚；首期喷发与三叠纪末大灭绝同时，随后中大西洋张开、盘古大陆开始解体。",
+   "refs": "Blackburn et al. 2013, Science; Davies et al. 2017, Nat. Commun.",
+   "skip": []
+  },
+  {
+   "id": "wrangellia",
+   "zh": "兰格利亚大洋高原",
+   "en": "Wrangellia",
+   "age": 230.0,
+   "range": [
+    231.0,
+    225.0
+   ],
+   "type": "OP",
+   "area": 0.2,
+   "vol": 0.1,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "WRANGELLIA",
+     230.0
+    ]
+   ],
+   "note": "形成于古太平洋中的大洋高原，后增生到北美西缘（现位于阿拉斯加–不列颠哥伦比亚）。",
+   "refs": "Greene et al. 2010, J. Petrol.",
+   "skip": []
+  },
+  {
+   "id": "siberia",
+   "zh": "西伯利亚暗色岩",
+   "en": "Siberian Traps",
+   "age": 252.2,
+   "range": [
+    252.2,
+    251.3
+   ],
+   "type": "CFB",
+   "area": 5.0,
+   "vol": 3.0,
+   "plume": null,
+   "env": "epme",
+   "match": [
+    [
+     "J",
+     "SIBERIAN TRAP",
+     252.2
+    ]
+   ],
+   "note": "岩床侵入含煤与蒸发岩地层释放大量 CO₂、甲烷与卤素，被认为是二叠纪末大灭绝（251.94 Ma，约 81% 海洋物种消失）的主要触发者。",
+   "refs": "Burgess & Bowring 2015, Sci. Adv.; Burgess et al. 2014, PNAS",
+   "skip": [],
+   "lonRange": [
+    55,
+    135
+   ]
+  },
+  {
+   "id": "emeishan",
+   "zh": "峨眉山大火成岩省",
+   "en": "Emeishan LIP",
+   "age": 260.0,
+   "range": [
+    260.0,
+    257.0
+   ],
+   "type": "CFB",
+   "area": 0.5,
+   "vol": 0.3,
+   "plume": null,
+   "env": "capitanian",
+   "match": [
+    [
+     "J",
+     "EMEISHAN",
+     260.0
+    ]
+   ],
+   "note": "位于扬子地块西缘（川滇黔），地幔柱成因证据包括穹状隆升与高温苦橄岩；与瓜德鲁普世末（卡匹敦期）生物危机同期。",
+   "refs": "Chung & Jahn 1995, Geology; He et al. 2003, EPSL; Zhong et al. 2014, Lithos",
+   "skip": []
+  },
+  {
+   "id": "panjal",
+   "zh": "潘贾尔暗色岩",
+   "en": "Panjal Traps",
+   "age": 289.0,
+   "range": [
+    290.0,
+    285.0
+   ],
+   "type": "CFB",
+   "area": 0.1,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "panjal",
+     289.0
+    ]
+   ],
+   "note": "位于克什米尔，与新特提斯洋张开有关。",
+   "refs": "Shellnutt et al. 2011, Lithos",
+   "skip": []
+  },
+  {
+   "id": "tarim",
+   "zh": "塔里木大火成岩省",
+   "en": "Tarim LIP",
+   "age": 290.0,
+   "range": [
+    291.0,
+    280.0
+   ],
+   "type": "CFB",
+   "area": 0.25,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "^Tarim$",
+     290.0
+    ]
+   ],
+   "note": "塔里木盆地二叠纪玄武岩与基性–超基性侵入体。",
+   "refs": "Xu et al. 2014, Lithos; Wei et al. 2014, Lithos",
+   "skip": []
+  },
+  {
+   "id": "sclip",
+   "zh": "斯卡格拉克中心火成岩省",
+   "en": "Skagerrak-Centred LIP",
+   "age": 300.0,
+   "range": [
+    300.0,
+    297.0
+   ],
+   "type": "CFB",
+   "area": 0.5,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "Oslo Rift",
+     300.0
+    ]
+   ],
+   "note": "包括挪威奥斯陆裂谷与苏格兰、北德盆地的同期岩浆作用。",
+   "refs": "Torsvik et al. 2008, GJI",
+   "skip": []
+  },
+  {
+   "id": "kola",
+   "zh": "科拉–第聂伯火成岩省",
+   "en": "Kola–Dnieper LIP",
+   "age": 375.0,
+   "range": [
+    380.0,
+    360.0
+   ],
+   "type": "CFB",
+   "area": 0.5,
+   "vol": null,
+   "plume": null,
+   "env": "ldme",
+   "match": [
+    [
+     "J",
+     "East European Platform",
+     375.0
+    ]
+   ],
+   "note": "东欧克拉通上的晚泥盆世碱性–基性岩浆作用。",
+   "refs": "Ernst & Youbi 2017, Palaeo3",
+   "skip": []
+  },
+  {
+   "id": "viluy",
+   "zh": "雅库茨克–维柳伊火成岩省",
+   "en": "Yakutsk–Vilyuy LIP",
+   "age": 376.7,
+   "range": [
+    376.7,
+    364.4
+   ],
+   "type": "CFB",
+   "area": 0.8,
+   "vol": null,
+   "plume": null,
+   "env": "ldme",
+   "match": [
+    [
+     "J",
+     "^Yakutsk$",
+     376.7
+    ],
+    [
+     "J",
+     "VilnBasin",
+     376.7
+    ]
+   ],
+   "note": "两期脉动（376.7 与 364.4 Ma），时间上接近晚泥盆世（弗拉斯–法门期）大灭绝。",
+   "refs": "Ricci et al. 2013, Palaeo3",
+   "skip": []
+  },
+  {
+   "id": "kalkarindji",
+   "zh": "卡尔卡林吉大火成岩省",
+   "en": "Kalkarindji",
+   "age": 510.7,
+   "range": [
+    511.0,
+    510.0
+   ],
+   "type": "CFB",
+   "area": 2.1,
+   "vol": null,
+   "plume": null,
+   "env": "cambrian4",
+   "match": [
+    [
+     "J",
+     "Kalkarindji",
+     510.7
+    ]
+   ],
+   "note": "澳大利亚北部最古老的显生宙大陆溢流玄武岩之一，与寒武纪第二–第三统之交的生物灭绝同期。",
+   "refs": "Jourdan et al. 2014, Geology",
+   "skip": []
+  },
+  {
+   "id": "wichita",
+   "zh": "威奇托火成岩省",
+   "en": "Wichita LIP",
+   "age": 532.0,
+   "range": [
+    535.0,
+    530.0
+   ],
+   "type": "CFB",
+   "area": 0.1,
+   "vol": 0.25,
+   "plume": null,
+   "env": null,
+   "circles": [
+    [
+     34.8,
+     -98.6,
+     250
+    ]
+   ],
+   "note": "南俄克拉何马拗拉槽中的双峰式岩浆作用（示意范围）。",
+   "refs": "Hanson et al. 2013, Lithosphere",
+   "skip": []
+  },
+  {
+   "id": "cimp",
+   "zh": "中伊阿佩托斯岩浆省",
+   "en": "Central Iapetus Magmatic Province",
+   "age": 615.0,
+   "range": [
+    615.0,
+    550.0
+   ],
+   "type": "DS",
+   "area": 1.0,
+   "vol": null,
+   "plume": null,
+   "env": "iapetus",
+   "circles": [
+    [
+     49.5,
+     -63.0,
+     650
+    ],
+    [
+     58.4,
+     6.0,
+     150
+    ]
+   ],
+   "note": "劳伦与波罗的裂离、伊阿佩托斯洋张开时的多期岩浆作用（长岭岩墙群 615 Ma、格伦维尔岩墙群 590 Ma、七岛杂岩 565 Ma；示意范围）。",
+   "refs": "Ernst & Bell 2010, Mineral. Petrol.; Higgins & van Breemen 1998, J. Geol.",
+   "skip": []
+  },
+  {
+   "id": "franklin",
+   "zh": "富兰克林大火成岩省",
+   "en": "Franklin LIP",
+   "age": 718.0,
+   "range": [
+    723.0,
+    712.0
+   ],
+   "type": "CFB+DS",
+   "area": 2.0,
+   "vol": null,
+   "plume": null,
+   "env": "sturtian",
+   "match": [
+    [
+     "J",
+     "NATKUSIAK FORMATION",
+     718.0
+    ]
+   ],
+   "circles": [
+    [
+     74.0,
+     -95.0,
+     700
+    ]
+   ],
+   "note": "罗迪尼亚裂解期间劳伦北缘的大规模岩浆作用；赤道附近大量玄武岩的风化被认为可能触发了斯图特冰期（雪球地球）。",
+   "refs": "Macdonald et al. 2010, Science; Denyszyn et al. 2009, CJES",
+   "skip": []
+  },
+  {
+   "id": "mundine",
+   "zh": "芒丁井大火成岩省",
+   "en": "Mundine Well LIP",
+   "age": 755.0,
+   "range": [
+    758.0,
+    752.0
+   ],
+   "type": "DS",
+   "area": 0.3,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "circles": [
+    [
+     -23.0,
+     116.0,
+     400
+    ]
+   ],
+   "note": "西澳大利亚岩墙群（示意范围）。",
+   "refs": "Wingate & Giddings 2000, Precambrian Res.",
+   "skip": []
+  },
+  {
+   "id": "gunbarrel",
+   "zh": "冈巴雷尔大火成岩省",
+   "en": "Gunbarrel LIP",
+   "age": 780.0,
+   "range": [
+    782.0,
+    775.0
+   ],
+   "type": "DS",
+   "area": 1.0,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "circles": [
+    [
+     54.0,
+     -120.0,
+     800
+    ]
+   ],
+   "note": "劳伦西缘长约 2000 km 的岩墙与岩床群，记录罗迪尼亚西缘的裂解（示意范围）。",
+   "refs": "Harlan et al. 2003, Precambrian Res.",
+   "skip": []
+  },
+  {
+   "id": "willouran",
+   "zh": "桂北–加德纳（威卢兰）大火成岩省",
+   "en": "Guibei–Gairdner (Willouran) LIP",
+   "age": 827.0,
+   "range": [
+    830.0,
+    815.0
+   ],
+   "type": "CFB+DS",
+   "area": 1.0,
+   "vol": null,
+   "plume": null,
+   "env": "rodiniarift",
+   "circles": [
+    [
+     25.5,
+     108.5,
+     400
+    ],
+    [
+     -31.0,
+     136.0,
+     500
+    ]
+   ],
+   "note": "华南与澳大利亚同期的约 825 Ma 镁铁质岩浆作用，被解释为罗迪尼亚之下“超级地幔柱”的产物（示意范围）。",
+   "refs": "Li et al. 1999, EPSL; Wingate et al. 1998, Precambrian Res.",
+   "skip": []
+  },
+  {
+   "id": "keweenawan",
+   "zh": "基韦诺（中大陆裂谷）大火成岩省",
+   "en": "Keweenawan (Midcontinent Rift)",
+   "age": 1109.0,
+   "range": [
+    1109.0,
+    1083.0
+   ],
+   "type": "CFB",
+   "area": 1.5,
+   "vol": 1.5,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "DULUTH GABBRO",
+     1096.0
+    ],
+    [
+     "J",
+     "MIDCONTINENT RIFT",
+     1109.0
+    ]
+   ],
+   "note": "北美中部夭折的大陆裂谷，主喷发约 1109–1083 Ma；随后格伦维尔造山运动使其闭合。",
+   "refs": "Swanson-Hysell et al. 2019, Geology; Davis & Green 1997, CJES",
+   "skip": []
+  },
+  {
+   "id": "umkondo",
+   "zh": "乌姆孔多大火成岩省",
+   "en": "Umkondo LIP",
+   "age": 1112.0,
+   "range": [
+    1112.0,
+    1108.0
+   ],
+   "type": "CFB+DS",
+   "area": 2.0,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "circles": [
+    [
+     -20.0,
+     31.0,
+     500
+    ]
+   ],
+   "note": "卡拉哈里克拉通上与基韦诺同期的岩浆事件（示意范围）。",
+   "refs": "Hanson et al. 2004, J. Petrol.; de Kock et al. 2014, Precambrian Res.",
+   "skip": []
+  },
+  {
+   "id": "warakurna",
+   "zh": "瓦拉库纳大火成岩省",
+   "en": "Warakurna LIP",
+   "age": 1078.0,
+   "range": [
+    1078.0,
+    1067.0
+   ],
+   "type": "CFB+DS",
+   "area": 1.5,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "circles": [
+    [
+     -26.0,
+     128.0,
+     700
+    ]
+   ],
+   "note": "澳大利亚中西部的岩床、岩墙与贾尔斯杂岩（示意范围）。",
+   "refs": "Wingate et al. 2004, Precambrian Res.",
+   "skip": []
+  },
+  {
+   "id": "mackenzie",
+   "zh": "麦肯齐大火成岩省",
+   "en": "Mackenzie LIP",
+   "age": 1267.0,
+   "range": [
+    1270.0,
+    1265.0
+   ],
+   "type": "CFB+DS",
+   "area": 2.7,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "circles": [
+    [
+     67.5,
+     -114.0,
+     700
+    ]
+   ],
+   "note": "以放射状巨型岩墙群和科珀曼河玄武岩为代表，是地幔柱头部的经典实例（示意范围）。",
+   "refs": "LeCheminant & Heaman 1989, EPSL; Ernst & Baragar 1992, Nature",
+   "skip": []
+  },
+  {
+   "id": "kuonamka",
+   "zh": "库奥南卡大火成岩省",
+   "en": "Kuonamka LIP",
+   "age": 1501.0,
+   "range": [
+    1503.0,
+    1498.0
+   ],
+   "type": "DS",
+   "area": 0.5,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "circles": [
+    [
+     71.0,
+     113.0,
+     400
+    ]
+   ],
+   "note": "西伯利亚阿纳巴尔地盾的岩墙群，与巴西圣弗朗西斯科克拉通同期岩墙可对比（示意范围）。",
+   "refs": "Ernst et al. 2016, Nat. Geosci.",
+   "skip": []
+  },
+  {
+   "id": "gawler",
+   "zh": "高勒山脉硅质大火成岩省",
+   "en": "Gawler Range Volcanics",
+   "age": 1592.0,
+   "range": [
+    1595.0,
+    1585.0
+   ],
+   "type": "SLIP",
+   "area": 0.03,
+   "vol": 0.03,
+   "plume": null,
+   "env": null,
+   "circles": [
+    [
+     -32.5,
+     135.5,
+     250
+    ]
+   ],
+   "note": "南澳大利亚以长英质火山岩为主的大火成岩省（示意范围）。",
+   "refs": "Allen et al. 2008, Precambrian Res.",
+   "skip": []
+  },
+  {
+   "id": "xionger",
+   "zh": "熊耳群火山岩省",
+   "en": "Xiong'er Volcanic Province",
+   "age": 1780.0,
+   "range": [
+    1780.0,
+    1750.0
+   ],
+   "type": "CFB",
+   "area": 0.06,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "circles": [
+    [
+     34.5,
+     111.5,
+     350
+    ]
+   ],
+   "note": "华北克拉通南缘的大规模火山岩（示意范围），与同期的太行岩墙群构成约 1.78 Ga 的岩浆事件。",
+   "refs": "Peng et al. 2008, Precambrian Res.; Zhao et al. 2004, Precambrian Res.",
+   "skip": []
+  },
+  {
+   "id": "chonaike",
+   "zh": "琼艾克硅质大火成岩省",
+   "en": "Chon Aike SLIP",
+   "age": 188.0,
+   "range": [
+    188.0,
+    153.0
+   ],
+   "type": "SLIP",
+   "area": 0.5,
+   "vol": 0.23,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "Chon Aike",
+     188.0
+    ]
+   ],
+   "note": "巴塔哥尼亚–南极半岛的长英质大火成岩省，分三期喷发。",
+   "refs": "Pankhurst et al. 2000, J. Petrol.; Bryan & Ernst 2008, ESR",
+   "skip": []
+  },
+  {
+   "id": "smo",
+   "zh": "西马德雷山脉硅质大火成岩省",
+   "en": "Sierra Madre Occidental SLIP",
+   "age": 32.0,
+   "range": [
+    38.0,
+    20.0
+   ],
+   "type": "SLIP",
+   "area": 0.3,
+   "vol": 0.4,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "Sierra Madre Occidental",
+     32.0
+    ]
+   ],
+   "note": "墨西哥西部的“熔结凝灰岩爆发”，峰期约 32–28 与 24–20 Ma。",
+   "refs": "Bryan & Ernst 2008, ESR",
+   "skip": []
+  },
+  {
+   "id": "whitsunday",
+   "zh": "圣灵群岛硅质大火成岩省",
+   "en": "Whitsunday SLIP",
+   "age": 132.0,
+   "range": [
+    132.0,
+    95.0
+   ],
+   "type": "SLIP",
+   "area": 0.5,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "Whitsunday",
+     132.0
+    ]
+   ],
+   "note": "澳大利亚东缘与冈瓦纳东缘裂解有关的长英质火山作用。",
+   "refs": "Bryan et al. 2012, Episodes",
+   "skip": []
+  },
+  {
+   "id": "kca",
+   "zh": "肯尼迪–康纳斯–奥本硅质大火成岩省",
+   "en": "Kennedy–Connors–Auburn SLIP",
+   "age": 305.0,
+   "range": [
+    320.0,
+    280.0
+   ],
+   "type": "SLIP",
+   "area": 0.5,
+   "vol": null,
+   "plume": null,
+   "env": null,
+   "match": [
+    [
+     "J",
+     "Kennedy-Connors-Auburn",
+     305.0
+    ]
+   ],
+   "note": "澳大利亚东北部晚石炭–早二叠世的长英质火山岩带。",
+   "refs": "Bryan & Ernst 2008, ESR",
+   "skip": []
+  }
+ ]
+}

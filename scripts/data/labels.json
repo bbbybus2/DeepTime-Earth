@@ -1,0 +1,388 @@
+{
+ "_note": "Present-day anchor points of continental blocks. Plate IDs are assigned from the model's static polygons at build time. win = [oldest, youngest] Ma for each name.",
+ "blocks": [
+  {
+   "id": "laurentia",
+   "names": [
+    [
+     1800,
+     300,
+     "劳伦",
+     "Laurentia"
+    ],
+    [
+     300,
+     0,
+     "北美",
+     "North America"
+    ]
+   ],
+   "lat": 58,
+   "lon": -98
+  },
+  {
+   "id": "baltica",
+   "names": [
+    [
+     1800,
+     300,
+     "波罗的",
+     "Baltica"
+    ],
+    [
+     300,
+     0,
+     "欧洲",
+     "Europe"
+    ]
+   ],
+   "lat": 61,
+   "lon": 34
+  },
+  {
+   "id": "siberia",
+   "names": [
+    [
+     1800,
+     0,
+     "西伯利亚",
+     "Siberia"
+    ]
+   ],
+   "lat": 64,
+   "lon": 106
+  },
+  {
+   "id": "amazonia",
+   "names": [
+    [
+     1800,
+     540,
+     "亚马孙",
+     "Amazonia"
+    ],
+    [
+     540,
+     0,
+     "南美",
+     "South America"
+    ]
+   ],
+   "lat": -6,
+   "lon": -60
+  },
+  {
+   "id": "westafrica",
+   "names": [
+    [
+     1800,
+     540,
+     "西非",
+     "West Africa"
+    ],
+    [
+     540,
+     0,
+     "非洲",
+     "Africa"
+    ]
+   ],
+   "lat": 21,
+   "lon": -6
+  },
+  {
+   "id": "congo",
+   "names": [
+    [
+     1800,
+     540,
+     "刚果",
+     "Congo"
+    ]
+   ],
+   "lat": -2,
+   "lon": 22
+  },
+  {
+   "id": "kalahari",
+   "names": [
+    [
+     1800,
+     540,
+     "卡拉哈里",
+     "Kalahari"
+    ]
+   ],
+   "lat": -25,
+   "lon": 24
+  },
+  {
+   "id": "saofrancisco",
+   "names": [
+    [
+     1800,
+     540,
+     "圣弗朗西斯科",
+     "São Francisco"
+    ]
+   ],
+   "lat": -13,
+   "lon": -43
+  },
+  {
+   "id": "india",
+   "names": [
+    [
+     1800,
+     0,
+     "印度",
+     "India"
+    ]
+   ],
+   "lat": 21,
+   "lon": 78
+  },
+  {
+   "id": "australia",
+   "names": [
+    [
+     1800,
+     0,
+     "澳大利亚",
+     "Australia"
+    ]
+   ],
+   "lat": -24,
+   "lon": 132
+  },
+  {
+   "id": "eantarctica",
+   "names": [
+    [
+     1800,
+     0,
+     "东南极",
+     "East Antarctica"
+    ]
+   ],
+   "lat": -78,
+   "lon": 80
+  },
+  {
+   "id": "northchina",
+   "names": [
+    [
+     1800,
+     0,
+     "华北",
+     "North China"
+    ]
+   ],
+   "lat": 38,
+   "lon": 113
+  },
+  {
+   "id": "southchina",
+   "names": [
+    [
+     1800,
+     0,
+     "华南",
+     "South China"
+    ]
+   ],
+   "lat": 29,
+   "lon": 108
+  },
+  {
+   "id": "tarim",
+   "names": [
+    [
+     1800,
+     0,
+     "塔里木",
+     "Tarim"
+    ]
+   ],
+   "lat": 39.5,
+   "lon": 83
+  },
+  {
+   "id": "arabia",
+   "names": [
+    [
+     30,
+     0,
+     "阿拉伯",
+     "Arabia"
+    ]
+   ],
+   "lat": 24,
+   "lon": 45
+  },
+  {
+   "id": "madagascar",
+   "names": [
+    [
+     160,
+     0,
+     "马达加斯加",
+     "Madagascar"
+    ]
+   ],
+   "lat": -19.5,
+   "lon": 46.5
+  },
+  {
+   "id": "greenland",
+   "names": [
+    [
+     60,
+     0,
+     "格陵兰",
+     "Greenland"
+    ]
+   ],
+   "lat": 73,
+   "lon": -40
+  },
+  {
+   "id": "avalonia",
+   "names": [
+    [
+     600,
+     420,
+     "阿瓦隆尼亚",
+     "Avalonia"
+    ]
+   ],
+   "lat": 47.5,
+   "lon": -53.5
+  },
+  {
+   "id": "zealandia",
+   "names": [
+    [
+     85,
+     0,
+     "西兰洲",
+     "Zealandia"
+    ]
+   ],
+   "lat": -47.5,
+   "lon": 172
+  }
+ ],
+ "super": [
+  {
+   "id": "nuna",
+   "zh": "努纳（哥伦比亚）超大陆",
+   "en": "Nuna / Columbia",
+   "win": [
+    1800,
+    1450
+   ],
+   "members": [
+    "laurentia",
+    "baltica",
+    "siberia",
+    "australia",
+    "northchina",
+    "india",
+    "eantarctica"
+   ]
+  },
+  {
+   "id": "rodinia",
+   "zh": "罗迪尼亚超大陆",
+   "en": "Rodinia",
+   "win": [
+    1000,
+    760
+   ],
+   "members": [
+    "laurentia",
+    "baltica",
+    "amazonia",
+    "westafrica",
+    "australia",
+    "eantarctica",
+    "congo",
+    "kalahari",
+    "siberia",
+    "india"
+   ]
+  },
+  {
+   "id": "gondwana",
+   "zh": "冈瓦纳大陆",
+   "en": "Gondwana",
+   "win": [
+    540,
+    180
+   ],
+   "members": [
+    "amazonia",
+    "westafrica",
+    "congo",
+    "kalahari",
+    "india",
+    "australia",
+    "eantarctica",
+    "arabia",
+    "madagascar",
+    "saofrancisco"
+   ]
+  },
+  {
+   "id": "laurussia",
+   "zh": "劳俄大陆",
+   "en": "Laurussia",
+   "win": [
+    420,
+    320
+   ],
+   "members": [
+    "laurentia",
+    "baltica",
+    "avalonia"
+   ]
+  },
+  {
+   "id": "pangea",
+   "zh": "盘古超大陆",
+   "en": "Pangea",
+   "win": [
+    320,
+    190
+   ],
+   "members": [
+    "laurentia",
+    "baltica",
+    "amazonia",
+    "westafrica",
+    "congo",
+    "kalahari",
+    "india",
+    "australia",
+    "eantarctica",
+    "siberia"
+   ]
+  },
+  {
+   "id": "laurasia",
+   "zh": "劳亚大陆",
+   "en": "Laurasia",
+   "win": [
+    190,
+    60
+   ],
+   "members": [
+    "laurentia",
+    "baltica",
+    "siberia",
+    "greenland"
+   ]
+  }
+ ]
+}

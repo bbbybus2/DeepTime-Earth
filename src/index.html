@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>深时地球演化图集</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <h1>深时地球：18 亿年板块、俯冲带与地幔柱</h1>
+      <p>全球板块重建模型 Müller et al. (2025) · 地幔参考系 · 1800 Ma 至今</p>
+    </div>
+    <div class="seg" role="group" aria-label="投影方式">
+      <button type="button" data-proj="globe" aria-pressed="true">地球仪</button>
+      <button type="button" data-proj="map" aria-pressed="false">平面图</button>
+    </div>
+    <label class="field">参考系 <select id="frame" aria-label="参考系"></select></label>
+  </header>
+
+  <main class="stage" id="stage">
+    <canvas id="map" role="img" aria-label="地球板块重建图，可拖动旋转、滚轮缩放、点击查看要素"></canvas>
+    <div class="frame-note" id="frameNote"></div>
+    <div class="legend-age" id="ageLegend">
+      洋壳年龄（百万年）
+      <canvas id="ageRamp" width="180" height="10"></canvas>
+      <div class="ticks"><span>0</span><span>50</span><span>100</span><span>200</span><span>≥300</span></div>
+    </div>
+    <div class="zoom">
+      <button class="icon-btn" id="zoomIn" type="button" aria-label="放大"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></button>
+      <button class="icon-btn" id="zoomOut" type="button" aria-label="缩小"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></button>
+      <button class="icon-btn" id="zoomReset" type="button" aria-label="复位视图"><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M3 9h12M9 3c-3 3-3 9 0 12M9 3c3 3 3 9 0 12" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></button>
+    </div>
+    <div class="tip" id="tip" role="status" aria-live="polite"></div>
+  </main>
+
+  <aside class="side">
+    <div class="tabs" role="tablist" aria-label="面板">
+      <button type="button" role="tab" id="t-now" aria-controls="p-now" aria-selected="true">此刻</button>
+      <button type="button" role="tab" id="t-layers" aria-controls="p-layers" aria-selected="false">图层</button>
+      <button type="button" role="tab" id="t-stats" aria-controls="p-stats" aria-selected="false">统计</button>
+      <button type="button" role="tab" id="t-about" aria-controls="p-about" aria-selected="false">说明</button>
+    </div>
+    <section class="panel" id="p-now" role="tabpanel" aria-labelledby="t-now">
+      <div id="selCard"></div>
+      <h2>地质年代</h2>
+      <div class="chips" id="unitChips"></div>
+      <h2>此时正在发生</h2>
+      <div id="activeList"></div>
+      <h2>事件时间线</h2>
+      <p class="muted small" style="margin-top:-4px">点击事件跳转到该时刻；已发生的事件会印在所在板块上随之移动。</p>
+      <ul class="feed" id="feed"></ul>
+    </section>
+    <section class="panel" id="p-layers" role="tabpanel" aria-labelledby="t-layers" hidden>
+      <h2>图层</h2>
+      <ul class="layers" id="layerList"></ul>
+      <p class="muted small">提示：拖动旋转，滚轮或双指缩放；点击任意要素或板块查看详情。键盘：空格播放/暂停，← → 步进 1 百万年（Shift 为 10）。</p>
+    </section>
+    <section class="panel" id="p-stats" role="tabpanel" aria-labelledby="t-stats" hidden>
+      <h2>全球板块边界统计</h2>
+      <p class="muted small" style="margin-top:-4px">由本项目对模型拓扑逐时间步（0–250 Ma 每 2.5 百万年，之前每 5 百万年）计算，是模型推算值而非观测值。点击图表可跳转时间。</p>
+      <div id="charts"></div>
+      <details>
+        <summary>数据表</summary>
+        <div id="statTable"></div>
+      </details>
+    </section>
+    <section class="panel about" id="p-about" role="tabpanel" aria-labelledby="t-about" hidden></section>
+  </aside>
+
+  <footer class="timebar">
+    <button class="play" id="play" type="button" aria-label="播放">
+      <svg viewBox="0 0 20 20" aria-hidden="true" id="playIcon"><path d="M6 4l11 6-11 6z" fill="currentColor"/></svg>
+    </button>
+    <div class="readout" aria-live="off">
+      <div class="ma" id="maText">252.0<small>Ma</small></div>
+      <div class="unit" id="unitText"></div>
+    </div>
+    <div class="tl-wrap">
+      <canvas id="timeline" tabindex="0" role="slider" aria-label="地质时间（百万年前）" aria-valuemin="0" aria-valuemax="1800" aria-valuenow="252"></canvas>
+      <div class="tl-controls">
+        <button class="step" type="button" data-step="10" aria-label="向过去 10 百万年">‹‹ 10</button>
+        <button class="step" type="button" data-step="1" aria-label="向过去 1 百万年">‹ 1</button>
+        <button class="step" type="button" data-step="-1" aria-label="向现在 1 百万年">1 ›</button>
+        <button class="step" type="button" data-step="-10" aria-label="向现在 10 百万年">10 ››</button>
+        <label class="field">速度
+          <select id="speed" aria-label="播放速度">
+            <option value="2">2 百万年/秒</option>
+            <option value="5">5 百万年/秒</option>
+            <option value="10" selected>10 百万年/秒</option>
+            <option value="25">25 百万年/秒</option>
+            <option value="60">60 百万年/秒</option>
+          </select>
+        </label>
+        <span class="muted small" id="tlHint">拖动时间轴或点击事件标记</span>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>/*__D3__*/</script>
+<script>/*__ROT__*/</script>
+<!--__DATA__-->
+<script>/*__APP__*/</script>
+</body>
+</html>
